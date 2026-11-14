@@ -13,6 +13,10 @@
 4. **Dependency Cleanup**: Remove dead packages (`dio`, `fl_chart`, `shimmer`) from `frontend/pubspec.yaml`.
 
 ## What's Done ✅
+- Generated **Official NMIMS Capstone Project Log Book (Session 35: docs/Aarogya_Sathi_Capstone_LogBook.docx)**:
+  - Authored the comprehensive 16-week Capstone Project Log Book (Appendix A.7) adhering strictly to NMIMS MPSTME Department of IT/AIML standards for Semester VII.
+  - Documented weekly reporting, task breakdowns, mentor reviews under Dr. Atul V. Dusane, and member deliverables for Jayesh Patil (C233), Abhijit Patil (C263), and Ritesh Pawar (C276) across all project milestones.
+
 - Generated **Final Capstone Blackbook Appendices Documentation (Session 34: `docs/AAROGYA_SATHI_BLACKBOOK_APPENDICES.md`)**:
   - Authored the exhaustive Markdown Appendices (A through D) adhering to NMIMS MPSTME Capstone Project standards (762 lines, ~70 KB).
   - Documented Certificate page administrative errata (correcting Abhijit's SAP ID to 70532100053 and stripping AI-humanizer phrases "normally" and "in many respects").

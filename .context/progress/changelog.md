@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-10-30 (Abhijit - Session 35: Official NMIMS Capstone Project Log Book)
+- [Abhijit] Authored and generated the official 16-week Capstone Project Log Book (\docs/Aarogya_Sathi_Capstone_LogBook.docx\):
+  - Formulated full Appendix A.7 Log Book conforming to SVKM's NMIMS MPSTME Department of IT/AIML requirements for Semester VII.
+  - Documented weekly logs, sprint tasks, milestones, and mentor reviews under Dr. Atul V. Dusane for Jayesh Patil (C233), Abhijit Patil (C263), and Ritesh Pawar (C276).
+
 ## 2026-10-30 (Abhijit - Session 34: Final Capstone Blackbook Appendices Documentation)
 - [Abhijit] Designed and generated comprehensive Markdown Blackbook Appendices (`docs/AAROGYA_SATHI_BLACKBOOK_APPENDICES.md`):
   - Formulated full Appendices A through D strictly adhering to NMIMS MPSTME Capstone Report standards:
