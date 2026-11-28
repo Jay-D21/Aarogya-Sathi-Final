@@ -96,4 +96,9 @@ flutter run --dart-define=GROQ_API_KEY=your_groq_key_here
 Built following **ICMR's "Ethical Guidelines for Application of AI in Biomedical Research and Healthcare" (March 2023)** — 10 ethical principles: Autonomy, Accountability, Safety, Trustworthiness, Validity, Non-discrimination, Data Privacy, Inclusiveness, Transparency, Professional Competence.
 
 ## License
-Academic project — SVKM's NMIMS Shirpur, 2026-27.
+Copyright (c) 2026 Aarogya Sathi contributors. All rights reserved.
+
+The source code and associated materials in this repository are proprietary and
+may not be copied, modified, redistributed, or used without prior written
+permission. This notice does not, by itself, protect an underlying idea or
+concept; separate legal protections may be required.
