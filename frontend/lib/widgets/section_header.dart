@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Jayesh Patil (Jay-D21). All Rights Reserved.
+// Proprietary and Confidential — Unauthorized copying, commercial use, or redistribution is prohibited.
+
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../config/theme.dart';

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Jayesh Patil (Jay-D21). All Rights Reserved.
+// Proprietary and Confidential — Unauthorized copying, commercial use, or redistribution is prohibited.
+
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
@@ -1366,7 +1369,7 @@ class _ProfileTab extends StatelessWidget {
               const SizedBox(height: 16),
 
               Center(
-                child: Text('Aarogya Sathi v1.0.0 · ICMR-Guided',
+                child: Text('Aarogya Sathi v1.0.0 · © 2026 Jayesh Patil',
                     style: GoogleFonts.inter(
                         fontSize: 11,
                         color: AppTheme.textMutedOf(context))),
@@ -1500,7 +1503,9 @@ class _ProfileTab extends StatelessWidget {
         content: Text(
           'Aarogya Sathi is an AI-powered personal health companion built for India.\n\n'
           'Designed under ICMR Ethical Guidelines for AI in Healthcare (2023) and compliant with the DPDP Act.\n\n'
-          'Version 1.0.0',
+          'Version 1.0.0\n'
+          '© 2026 Jayesh Patil (Jay-D21). All Rights Reserved.\n'
+          'Proprietary non-commercial license. Unauthorized copying, resale, or redistribution is prohibited.',
           style: GoogleFonts.inter(fontSize: 14),
         ),
         actions: [
@@ -1623,7 +1628,8 @@ class _ProfileTab extends StatelessWidget {
             'By using Aarogya Sathi, you agree that:\n\n'
             '1. Informational Companion: The AI assistant offers preventive wellness guidance, NOT clinical diagnosis or prescriptions.\n\n'
             '2. Emergency Care: In case of acute symptoms or life-threatening distress, contact National Emergency 112 / 108 immediately.\n\n'
-            '3. Data Protection: In compliance with Indian digital health guidelines, your telemetry is processed securely without tracking identifiers.',
+            '3. Data Protection: In compliance with Indian digital health guidelines, your telemetry is processed securely without tracking identifiers.\n\n'
+            '4. Intellectual Property & License: All source code, UI designs, curated knowledge bases, and brand assets are Copyright © 2026 Jayesh Patil (Jay-D21). All Rights Reserved. Licensed solely for personal, non-commercial use; copying, cloning, or commercial exploitation is prohibited.',
             style: GoogleFonts.inter(fontSize: 13, height: 1.4),
           ),
         ),

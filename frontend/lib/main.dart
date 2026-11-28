@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Jayesh Patil (Jay-D21). All Rights Reserved.
+// Proprietary and Confidential — Unauthorized copying, commercial use, or redistribution is prohibited.
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';

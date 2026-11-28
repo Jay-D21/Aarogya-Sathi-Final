@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Jayesh Patil (Jay-D21). All Rights Reserved.
+# Proprietary and Confidential — Unauthorized copying, commercial use, or redistribution is prohibited.
+
 """Safety router for blocking unsafe queries before they reach the RAG pipeline.
 
 Uses Semantic Router for fast (<100ms) vector-based intent classification.

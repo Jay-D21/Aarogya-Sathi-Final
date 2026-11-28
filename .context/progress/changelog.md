@@ -1,7 +1,14 @@
 # Changelog
 
+## 2026-11-28 (Jayesh - Session 32: Proprietary License & IP Protection Rollout)
+- [Jayesh] Locked down codebase, assets, and knowledge bundle under Proprietary View-Only & Non-Commercial License:
+  - Created root `LICENSE` naming `Jayesh Patil (Jay-D21)` as copyright holder (`© 2026 All Rights Reserved`), granting view-only GitHub inspection and personal non-commercial Play Store app usage while strictly barring copying, commercial resale, cloning, SaaS hosting, derivative redistribution, and external AI/ML training (`icmr-knowledge-bundle/`, prompts, `ASLogo.svg`).
+  - Replaced legacy academic placeholder in `README.md` with proprietary badge and License & IP section.
+  - Added Intellectual Property & License terms to `docs/privacy-policy.html`, `docs/playstore_listing.md`, and in-app About/Terms dialogs (`frontend/lib/screens/home/home_screen.dart`).
+  - Added proprietary copyright headers across all 26 `backend/**/*.py` and 43 `frontend/lib/**/*.dart` source files.
+
 ## 2026-10-30 (Abhijit - Session 35: Official NMIMS Capstone Project Log Book)
-- [Abhijit] Authored and generated the official 16-week Capstone Project Log Book (\docs/Aarogya_Sathi_Capstone_LogBook.docx\):
+- [Abhijit] Authored and generated the official 16-week Capstone Project Log Book (`docs/Aarogya_Sathi_Capstone_LogBook.docx`):
   - Formulated full Appendix A.7 Log Book conforming to SVKM's NMIMS MPSTME Department of IT/AIML requirements for Semester VII.
   - Documented weekly logs, sprint tasks, milestones, and mentor reviews under Dr. Atul V. Dusane for Jayesh Patil (C233), Abhijit Patil (C263), and Ritesh Pawar (C276).
 

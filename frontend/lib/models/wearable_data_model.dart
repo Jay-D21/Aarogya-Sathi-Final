@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Jayesh Patil (Jay-D21). All Rights Reserved.
+// Proprietary and Confidential — Unauthorized copying, commercial use, or redistribution is prohibited.
+
 /// Snapshot of wearable sensor readings at a point in time.
 /// Includes raw values from Health Connect alongside computed metrics
 /// such as active calories derived from step cadence and user weight.

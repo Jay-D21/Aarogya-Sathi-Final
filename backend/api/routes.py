@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Jayesh Patil (Jay-D21). All Rights Reserved.
+# Proprietary and Confidential — Unauthorized copying, commercial use, or redistribution is prohibited.
+
 from fastapi import APIRouter, Query, Path
 from sse_starlette.sse import EventSourceResponse
 from backend.context.aqi import get_aqi

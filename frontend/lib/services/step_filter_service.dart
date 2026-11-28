@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Jayesh Patil (Jay-D21). All Rights Reserved.
+// Proprietary and Confidential — Unauthorized copying, commercial use, or redistribution is prohibited.
+
 /// Intelligent gait and cadence filter to prevent false-positive step counts
 /// caused by idle hand movements, desk typing, or phone fidgeting.
 /// Filters raw accelerometer data to remove spurious step counts from

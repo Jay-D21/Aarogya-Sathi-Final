@@ -1,0 +1,97 @@
+PROPRIETARY SOFTWARE LICENSE & INTELLECTUAL PROPERTY NOTICE
+Aarogya Sathi (आरोग्य साथी) — Personal AI Health Companion
+Package ID: com.aarogyasathi.app
+
+Copyright (c) 2026 Jayesh Patil (GitHub: Jay-D21). All Rights Reserved.
+Contact: ilabs4u@gmail.com
+
+================================================================================
+1. OWNERSHIP OF INTELLECTUAL PROPERTY
+================================================================================
+This repository, software application, source code, documentation, and all
+associated assets ("the Software") — including without limitation:
+
+  (a) Frontend mobile application code (Flutter / Dart), UI/UX layouts, themes,
+      motion choreography, and compiled binaries (.apk / .aab);
+  (b) Backend services (FastAPI / Python), Agentic CRAG pipeline, intent routing,
+      LLM prompt engineering templates, XML context schemas, and safety router
+      utterance banks;
+  (c) The curated OKF clinical knowledge bundle (`icmr-knowledge-bundle/`),
+      clinical classification utilities, and Gold Standard evaluation datasets
+      (`benchmark/`, `evaluation/`);
+  (d) Brand assets, trademarks, logos (`ASLogo.svg`), app icons, store graphics,
+      architecture diagrams, and research manuscripts;
+
+are the exclusive proprietary property of Jayesh Patil (Jay-D21) ("Copyright
+Holder"). All rights, title, and interest not expressly granted below are
+strictly reserved.
+
+================================================================================
+2. PERMITTED USE (VIEW-ONLY & PERSONAL END-USER ACCESS)
+================================================================================
+Subject to strict compliance with all terms of this License, the Copyright Holder
+grants only the following limited, revocable, non-exclusive, non-transferable
+permissions:
+
+  (a) Public Repository Viewing: You may view the source code and documentation
+      in this public GitHub repository solely for personal inspection, academic
+      review, or educational verification.
+  (b) Official End-User Application Use: End users who install the compiled
+      Aarogya Sathi mobile application directly from the official Google Play
+      Store listing (`com.aarogyasathi.app`) may use the application strictly for
+      personal, non-commercial health awareness, subject to the Privacy Policy
+      and Medical Disclaimer.
+
+================================================================================
+3. PROHIBITED ACTIONS (ZERO COPYING, COMMERCIALIZATION, OR DERIVATIVES)
+================================================================================
+Except with explicit, prior written authorization signed by the Copyright Holder,
+you are STRICTLY PROHIBITED from:
+
+  (a) Commercial Use & Monetization: Selling, reselling, licensing, sublicensing,
+      renting, leasing, hosting as a paid or ad-supported service (SaaS/API),
+      or otherwise exploiting the Software, prompts, or knowledge bundle for
+      any commercial purpose or financial gain;
+  (b) Copying, Modification & Redistribution: Copying, cloning, duplicating,
+      modifying, adapting, translating, reverse-engineering, decompiling, or
+      redistributing any portion of the source code, UI design, prompts, or
+      compiled builds on Google Play Store, Apple App Store, GitHub, or any
+      other platform;
+  (c) Competitive Cloning & Concept Misappropriation: Reproducing the
+      proprietary architecture, workflow design, multi-agent CRAG orchestration,
+      curated clinical knowledge structure, or distinctive look-and-feel to
+      create competing or derivative applications or services;
+  (d) AI/ML Training & Dataset Scraping: Scraping, extracting, or using any
+      source code, OKF Markdown knowledge files, prompt templates, or evaluation
+      datasets to train, fine-tune, or benchmark external AI/ML models;
+  (e) Brand & Trademark Misuse: Using the names "Aarogya Sathi", "आरोग्य साथी",
+      "i Labs", the logo `ASLogo.svg`, or associated visual assets in any other
+      product, repository, or promotional material.
+
+================================================================================
+4. THIRD-PARTY COMPONENTS & PUBLIC GUIDELINES
+================================================================================
+Third-party open-source packages (Flutter plugins, Python libraries) and public
+clinical reference standards (ICMR guidelines, Open Knowledge Format spec)
+remain subject to their respective third-party licenses and attributions. This
+License applies strictly to all original code, integrations, curation, prompts,
+assets, and architecture authored in this project.
+
+================================================================================
+5. DISCLAIMER OF WARRANTY & MEDICAL NOTICE
+================================================================================
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. AAROGYA SATHI IS AN INFORMATIONAL WELLNESS COMPANION ONLY AND DOES NOT
+PROVIDE MEDICAL DIAGNOSIS, PRESCRIPTION, OR CLINICAL TREATMENT. IN A MEDICAL
+EMERGENCY, CALL 112 OR 108 IMMEDIATELY.
+
+================================================================================
+6. GOVERNING LAW & ENFORCEMENT
+================================================================================
+This License is governed by the laws of India, including the Copyright Act,
+1957 and the Information Technology Act, 2000. Unauthorized copying, cloning,
+redistribution, or commercial exploitation constitutes copyright and intellectual
+property infringement subject to legal remedies, takedown notices (DMCA /
+Google Play IP complaints), and damages.
+
+For licensing, collaboration, or permission inquiries, contact: ilabs4u@gmail.com

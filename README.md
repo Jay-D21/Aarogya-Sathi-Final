@@ -1,5 +1,7 @@
 # Aarogya Sathi — AI-powered Digital Health Assistant
 
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary_All_Rights_Reserved-B3261E.svg)](LICENSE)
+
 > **Context-aware digital health assistant** for India, built on ICMR clinical guidelines with personalized, multilingual, environment-aware health advice.
 
 ## Team
@@ -95,5 +97,13 @@ flutter run --dart-define=GROQ_API_KEY=your_groq_key_here
 ## Design Framework
 Built following **ICMR's "Ethical Guidelines for Application of AI in Biomedical Research and Healthcare" (March 2023)** — 10 ethical principles: Autonomy, Accountability, Safety, Trustworthiness, Validity, Non-discrimination, Data Privacy, Inclusiveness, Transparency, Professional Competence.
 
-## License
-Academic project — SVKM's NMIMS Shirpur, 2026-27.
+## License & Intellectual Property
+
+**Copyright © 2026 Jayesh Patil (Jay-D21). All Rights Reserved.**
+
+This project is released under a **Proprietary View-Only & Non-Commercial License** — see the full [LICENSE](LICENSE) file for terms.
+
+- **Permitted:** Viewing this repository on GitHub for personal inspection/review, and installing/using the compiled app from the official Google Play Store listing (`com.aarogyasathi.app`) for personal, non-commercial health awareness.
+- **Strictly Prohibited:** Copying, cloning for reuse, modifying, redistributing, reselling, hosting commercially (SaaS/API), extracting prompts or `icmr-knowledge-bundle/` files for competing products or AI model training, or reusing the **Aarogya Sathi** / **i Labs** brand and `ASLogo.svg` assets without prior written permission (`ilabs4u@gmail.com`).
+
+Academic milestone submitted at SVKM's NMIMS Shirpur (2026–27).

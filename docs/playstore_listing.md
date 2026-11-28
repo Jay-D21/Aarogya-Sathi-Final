@@ -48,3 +48,7 @@ ilabs4u@gmail.com
 
 ## Privacy Policy URL
 https://jay-d21.github.io/Aarogya-Sathi-Final/privacy-policy.html
+
+## Copyright & License
+© 2026 Jayesh Patil (Jay-D21). All Rights Reserved.
+Proprietary View-Only & Non-Commercial License — Free for personal end-user use via Google Play Store. Copying, cloning, modification, commercial resale, or redistribution is strictly prohibited without prior written permission.

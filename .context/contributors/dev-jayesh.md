@@ -34,6 +34,11 @@
 4. **Final report architecture diagrams**: Update with agentic flow (Ritesh to create, Jayesh to review)
 
 ## Session Log
+- **2026-11-28 (Session 32)**: Proprietary Intellectual Property & Licensing Protection:
+  - Added root `LICENSE` (Copyright © 2026 Jayesh Patil / Jay-D21, All Rights Reserved — permits GitHub repository viewing and personal Google Play Store app usage while prohibiting copying, cloning, commercial resale, SaaS hosting, derivative apps, or AI dataset scraping).
+  - Updated `README.md`, `docs/privacy-policy.html`, and `docs/playstore_listing.md` with proprietary license and IP notices.
+  - Updated in-app About, Terms & Privacy Policy dialogs, and footer caption in `frontend/lib/screens/home/home_screen.dart`.
+  - Added proprietary copyright headers to all 26 `backend/` Python files and 43 `frontend/lib/` Dart source files.
 - **2026-10-29 (Session 31)**: Emergency Router 108 EMRI Ambulance Dispatch & Play Store Assets:
   - Updated \EMERGENCY_RESPONSE\ in \ackend/safety/router.py\ to include national emergency 112 with 108 (EMRI) / 102 (NHM) ambulance dispatch per review comment #24.
   - Ingested Play Store screenshots and brand graphic assets into \docs/brand/\.
